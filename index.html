@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Protein Map · 단백질 식당 지도</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<header><strong><svg width="33" height="36" viewBox="0 0 34 36"><path fill="#00a574" d="M17 36Q1 23 1 16a16 16 0 1 1 32 0Q33 23 17 36"/><path fill="white" d="M18 4 9 18h7l-1 9 10-14h-8Z"/></svg>Protein Map</strong><span>반경 1km</span><button id="saved">♡ 저장한 식당</button></header>
+<main>
+<section tabindex="0" aria-label="검색 필터와 식당 메뉴 목록">
+<h1>여의도 · 전체 메뉴</h1>
+<input type="search" id="query" aria-label="식당 또는 메뉴 검색" placeholder="식당, 건물, 음식 종류, 메뉴 검색">
+<div class="cuisineTitle">음식 종류 <small>여러 개 선택 가능</small></div>
+<div id="cuisines" role="group" aria-label="음식 종류"></div>
+<div class="filters">
+<select id="protein" aria-label="최소 단백질"><option value="0">단백질 전체</option><option value="30">30g 이상</option><option value="40">40g 이상</option><option value="50">50g 이상</option></select>
+<button id="reset">초기화</button></div>
+<div class="budget">
+ <div class="budgetTitle"><b>가격대</b><button id="clearBudget">전체 가격</button></div>
+ <div id="binSummary" aria-live="polite"></div>
+ <div class="priceTrack">
+  <div id="histogram" role="group" aria-label="가격별 메뉴 수, 막대를 선택하면 해당 가격만 표시"></div>
+  <div class="rail"><i id="fill"></i></div>
+  <input id="lower" type="range" min="0" max="51000" step="1000" value="0" aria-label="최소 가격 슬라이더">
+  <input id="upper" type="range" min="0" max="51000" step="1000" value="51000" aria-label="최대 가격 슬라이더">
+ </div>
+ <div class="ticks"><span>0원</span><span>1만</span><span>2만</span><span>3만</span><span>4만</span><span>5만+</span></div>
+ <div class="limits">
+  <label>최소<input id="floor" inputmode="numeric" value="0" aria-label="최소 가격 원" maxlength="9"></label>
+  <span>―</span>
+  <label>최대<input id="price" inputmode="numeric" placeholder="제한 없음" aria-label="최대 가격 원" maxlength="9"></label>
+ </div>
+</div>
+<details id="mapSetup" hidden><summary>카카오맵 설정</summary>
+<p>카카오맵 사용 설정을 ON으로 바꾸고 해당 JavaScript 키의 SDK 도메인에 <b id="domain"></b>을 등록하세요.</p>
+<form id="keyForm"><input type="password" autocomplete="off" aria-label="카카오 JavaScript 키" placeholder="카카오 JavaScript 키만 입력" required pattern="[a-fA-F0-9]{32}"><button>이 탭에 적용</button><button type="button" id="forgetKey">입력 취소 및 초기화</button></form>
+</details><small id="mapStatus" role="status"></small>
+<div id="notice" role="status">여의도 심팩빌딩 반경 1km · 직선거리 · 단백질 하한 기준</div><!-- REGION_REQUEST -->
+<button id="add" hidden>＋ 지도 중심에 식당 등록</button><div class="views"><button id="stores">식당별 보기</button><button id="dishes">전체 메뉴</button></div><div class="bar"><b id="count" aria-live="polite"></b><select id="order" aria-label="정렬"><option value="distance">가까운 순</option><option value="ratio">가성비 순</option><option value="protein">단백질 높은 순</option><option value="price">낮은 가격 순</option></select></div>
+<div id="list"></div>
+</section>
+<article aria-label="식당 지도">
+<div id="world"></div>
+<div class="tools"><button id="near" disabled>1km 전체 식당 찾기</button><button id="gps">◎ 심팩빌딩</button></div>
+<div id="detail" hidden></div>
+</article>
+</main>
+<dialog id="editor"><form id="form">
+<button type="button" id="cancel">✕</button><h2>메뉴 영양 분석</h2>
+<label>식당명<input required id="restaurant" maxlength="80"></label>
+<label>메뉴<input required id="dish" placeholder="예시) 닭가슴살 포케" maxlength="100"></label>
+<label>가격(원)<input required type="number" min="1" max="9999999" id="cost"></label>
+<label>구성 및 중량<input id="portion" maxlength="400" placeholder="예시) 익힌 닭 150g, 현미밥 100g"></label>
+<p>메뉴와 구성만 OpenAI에 전송합니다. API 비용이 발생할 수 있습니다.</p>
+<button id="analyze">영양정보 미리보기</button>
+<p id="result" role="status"></p>
+<button type="button" id="approve" hidden>검토 완료 · 지도 파일에 저장</button>
+</form></dialog>
+<script src="catalog.js"></script>
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script defer src="maps.js"></script>
+<script defer src="app.js"></script>
+</html>

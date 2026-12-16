@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000">
+<defs><pattern id="blocks" width="140" height="100" patternUnits="userSpaceOnUse">
+<rect width="140" height="100" fill="#fff"/>
+<rect x="3" y="3" width="134" height="94" rx="6" fill="#eef0ec"/>
+<path fill="#e3e6e2" d="M9 9h33v36H9zM47 9h57v19H47zM110 9h21v40h-21zM10 53h48v38H10zM66 35h37v28H66zM66 70h64v21H66z"/>
+</pattern></defs>
+<rect width="1200" height="1000" fill="#eef0ec"/>
+<g transform="rotate(-13 600 500)">
+<rect x="-300" y="-300" width="1800" height="1600" fill="url(#blocks)"/>
+<path fill="#c5e7cc" d="M283 303h134v194H283zM703 503h134v95H703zM563 103h274v94H563zM423 603h134v94H423z"/>
+<path d="M-200 615Q220 830 550 755T1500 600" stroke="#b4e2cc" stroke-width="129" fill="none"/>
+<path d="M-200 615Q220 830 550 755T1500 600" stroke="#a4d9ef" stroke-width="86" fill="none"/>
+<path d="M560 -300V1300M-200 500H1500M840 -300V1300M-200 300H1500" stroke="white" stroke-width="21"/>
+<path d="M560 -300V1300M-200 500H1500" stroke="#ffe3a2" stroke-width="13"/>
+<path d="M-200 510H1500" stroke="#79cda0" stroke-width="4"/>
+<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#739087"><text x="350" y="407">한빛공원</text><text x="770" y="555">솔빛광장</text><text x="490" y="650">숲길공원</text><text x="740" y="505">한빛대로</text><text x="460" y="305">중앙로</text><text x="690" y="731">솔빛천</text></g>
+</g>
+<circle cx="600" cy="500" r="26" fill="#4284fc33"/><circle cx="600" cy="500" r="11" stroke="white" stroke-width="4" fill="#4284fc"/>
+<text x="600" y="538" text-anchor="middle" fill="#275895" font-family="sans-serif" font-weight="bold" stroke="white" stroke-width="4" paint-order="stroke">한빛역</text></svg>

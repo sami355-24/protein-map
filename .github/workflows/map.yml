@@ -1,0 +1,55 @@
+name: Protein Map
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 22 * * 0'
+  workflow_dispatch:
+concurrency:
+  group: protein-map
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/test.mjs
+      - if: github.event_name != 'push'
+        run: node scripts/update.mjs
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PRICE_CHECK: ${{ vars.PRICE_CHECK }}
+      - if: github.event_name != 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: menu-review
+          path: review.json
+      - run: node scripts/test.mjs
+      - if: github.event_name != 'push'
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions[bot]@users.noreply.github.com
+          git add data/*.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh Yeouido restaurants and nutrition'
+            git push
+          fi
+      - run: mkdir public && cp -R index.html app.js maps.js style.css catalog.js data public/
+      - run: node scripts/request-link.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
