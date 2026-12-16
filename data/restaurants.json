@@ -7,7 +7,8 @@
     "address": "국제금융로6길 30 · 백상빌딩 1층 110호",
     "source": "https://www.diningcode.com/profile.php?rid=ZBt5IUjFFYSd",
     "cuisine": "샐러드",
-    "category": "샐러드"
+    "category": "샐러드",
+    "kakaoLink": "https://map.kakao.com/place/2055794284"
   },
   {
     "id": "jinju",
@@ -17,7 +18,8 @@
     "address": "국제금융로6길 33 · 여의도백화점 지하 1층",
     "source": "https://www.diningcode.com/profile.php?rid=bU86YrsRCMcb",
     "cuisine": "한식",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/8094563"
   },
   {
     "id": "fish",
@@ -27,7 +29,8 @@
     "address": "국제금융로 86 · 롯데캐슬 아이비 지하 1층",
     "source": "https://superchart.com/ko/stores/hwadeogeurogan-godeungeo-bansang-yeouido/",
     "cuisine": "한식",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/465922451"
   },
   {
     "id": "mamas",
@@ -57,7 +60,8 @@
     "lng": 126.9266143,
     "address": "국제금융로 10 · IFC몰 L3층",
     "source": "https://www.diningcode.com/profile.php?rid=VQ8owSBmVmVu",
-    "category": "중식"
+    "category": "중식",
+    "kakaoLink": "https://map.kakao.com/place/1937697445"
   },
   {
     "id": "katsu8",
@@ -67,7 +71,8 @@
     "lng": 126.9266143,
     "address": "국제금융로 10 · IFC몰 L3층",
     "source": "https://www.diningcode.com/profile.php?rid=iY9RUn2MTNSf",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/1174801063"
   },
   {
     "id": "theplace",
@@ -132,7 +137,8 @@
     "name": "오르조 르브텀 여의도",
     "source": "https://www.diningcode.com/profile.php?rid=IvOquJxfkt20",
     "cuisine": "파스타",
-    "category": "양식"
+    "category": "양식",
+    "kakaoLink": "https://map.kakao.com/place/1221570815"
   },
   {
     "id": "yd-aneoalk3yzrt",
@@ -154,7 +160,8 @@
     "name": "구마산",
     "source": "https://www.diningcode.com/profile.php?rid=qqYHHQKnYpzo",
     "cuisine": "추어탕, 불갈비",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/9660921"
   },
   {
     "id": "yd-hjlmqily9ftu",
@@ -165,7 +172,8 @@
     "name": "그냥",
     "source": "https://www.diningcode.com/profile.php?rid=HjlMQILy9fTU",
     "cuisine": "커피, 라떼",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/545004578"
   },
   {
     "id": "yd-p0losw2lorrt",
@@ -176,7 +184,8 @@
     "name": "스시다정",
     "source": "https://www.diningcode.com/profile.php?rid=p0loSW2Lorrt",
     "cuisine": "스시오마카세",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/1249098604"
   },
   {
     "id": "yd-e734rprqi8bi",
@@ -187,7 +196,8 @@
     "name": "달리181 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=E734RpRqI8bi",
     "cuisine": "파스타, 빠네",
-    "category": "양식"
+    "category": "양식",
+    "kakaoLink": "https://map.kakao.com/place/1217940086"
   },
   {
     "id": "yd-ihora9eoweir",
@@ -209,7 +219,8 @@
     "name": "열빈",
     "source": "https://www.diningcode.com/profile.php?rid=a1dZYF6SojFu",
     "cuisine": "중식",
-    "category": "중식"
+    "category": "중식",
+    "kakaoLink": "https://map.kakao.com/place/8008953"
   },
   {
     "id": "yd-gctsmzphlqdo",
@@ -220,7 +231,8 @@
     "name": "육회관포차",
     "source": "https://www.diningcode.com/profile.php?rid=GctSmZpHlqdO",
     "cuisine": "육회, 우니",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/1191439138"
   },
   {
     "id": "yd-oxtvkhlo8xob",
@@ -242,7 +254,8 @@
     "name": "오조망개떡",
     "source": "https://www.diningcode.com/profile.php?rid=l98o3Sftooqs",
     "cuisine": "떡집, 망개떡",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/1247882210"
   },
   {
     "id": "yd-uj0eupulbbc3",
@@ -264,7 +277,8 @@
     "name": "청하",
     "source": "https://www.diningcode.com/profile.php?rid=YVIhh0GVqnRP",
     "cuisine": "횟집, 청하",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/8095989"
   },
   {
     "id": "yd-3klp70rla5wu",
@@ -275,7 +289,8 @@
     "name": "마치커피",
     "source": "https://www.diningcode.com/profile.php?rid=3KlP70rlA5wu",
     "cuisine": "커피, 글레이즈",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/27311687"
   },
   {
     "id": "yd-ez1vfwx1smz1",
@@ -297,7 +312,8 @@
     "name": "엘리스 파이",
     "source": "https://www.diningcode.com/profile.php?rid=SsjGVJ97r8As",
     "cuisine": "베이커리, 타르트",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/9906320"
   },
   {
     "id": "yd-rs0rmxqimt2f",
@@ -308,7 +324,8 @@
     "name": "오누",
     "source": "https://www.diningcode.com/profile.php?rid=RS0RMXQimt2f",
     "cuisine": "곱창전골",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/1733266787"
   },
   {
     "id": "yd-tms9lyckvtmw",
@@ -350,7 +367,8 @@
     "name": "별미볶음점 2호점",
     "source": "https://www.diningcode.com/profile.php?rid=ZC6LpUwIvDoI",
     "cuisine": "제육볶음",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/17515320"
   },
   {
     "id": "yd-bpwqevtwuqu8",
@@ -380,7 +398,8 @@
     "name": "퀴진알",
     "source": "https://www.diningcode.com/profile.php?rid=Hye2vTp7KAdV",
     "cuisine": "레스토랑, 양식",
-    "category": "양식"
+    "category": "양식",
+    "kakaoLink": "https://map.kakao.com/place/9472322"
   },
   {
     "id": "yd-dxqw2uffy93s",
@@ -410,7 +429,8 @@
     "name": "향토",
     "source": "https://www.diningcode.com/profile.php?rid=eKvq41h6okLs",
     "cuisine": "보쌈, 문어보쌈",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/14580530"
   },
   {
     "id": "yd-pzoh5leszzkx",
@@ -420,7 +440,8 @@
     "name": "진가 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=pzOH5LeSZZKx",
     "cuisine": "위구르요리, 국물닭갈비",
-    "category": "기타"
+    "category": "기타",
+    "kakaoLink": "https://map.kakao.com/place/1086779132"
   },
   {
     "id": "yd-ix7zsd5goorz",
@@ -460,7 +481,8 @@
     "name": "별미볶음점",
     "source": "https://www.diningcode.com/profile.php?rid=VFzkUAnuPYrb",
     "cuisine": "제육볶음",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/21332962"
   },
   {
     "id": "yd-4pximf0wkmta",
@@ -470,7 +492,8 @@
     "name": "도스마스 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=4pXiMF0WkMtA",
     "cuisine": "멕시코음식, 부리또",
-    "category": "멕시칸"
+    "category": "멕시칸",
+    "kakaoLink": "https://map.kakao.com/place/1785968312"
   },
   {
     "id": "yd-b33cc8hdggkr",
@@ -480,7 +503,8 @@
     "name": "이와타",
     "source": "https://www.diningcode.com/profile.php?rid=b33Cc8hdGgkr",
     "cuisine": "라멘, 쇼유라멘",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/857970676"
   },
   {
     "id": "yd-exerloobxdpk",
@@ -490,7 +514,8 @@
     "name": "인덕원비빔국수 여의도직영점",
     "source": "https://www.diningcode.com/profile.php?rid=eXErLOoBxdpK",
     "cuisine": "비빔국수, 잔치국수",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/374265582"
   },
   {
     "id": "yd-kbr2ioueplcx",
@@ -520,7 +545,8 @@
     "name": "더카페 여의도백화점점",
     "source": "https://www.diningcode.com/profile.php?rid=mUqdhPS9RGbB",
     "cuisine": "커피, 카페",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/24074872"
   },
   {
     "id": "yd-myrjxhgd65ik",
@@ -530,7 +556,8 @@
     "name": "우동명가 다카마쓰 여의도직영점",
     "source": "https://www.diningcode.com/profile.php?rid=myRJXhGd65iK",
     "cuisine": "우동, 카레우동",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/495502895"
   },
   {
     "id": "yd-yebotekofzxv",
@@ -550,7 +577,8 @@
     "name": "란나타이",
     "source": "https://www.diningcode.com/profile.php?rid=G36NC3dRrkFH",
     "cuisine": "태국음식, 팟타이",
-    "category": "타이"
+    "category": "타이",
+    "kakaoLink": "https://map.kakao.com/place/10364831"
   },
   {
     "id": "yd-hkbrhubmmd0g",
@@ -560,7 +588,8 @@
     "name": "스아게 롯데아이비 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=HKBRhuBMMD0g",
     "cuisine": "카레, 스프카레",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/749645591"
   },
   {
     "id": "yd-mv7gtvewtagx",
@@ -590,7 +619,8 @@
     "name": "녹지 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=95nql4pLf9fG",
     "cuisine": "양고기, 소고기",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/154746319"
   },
   {
     "id": "yd-fn5fmk3mxamq",
@@ -610,7 +640,8 @@
     "name": "서궁",
     "source": "https://www.diningcode.com/profile.php?rid=Jz1t9XTzGzbH",
     "cuisine": "짜장면, 오향장육",
-    "category": "중식"
+    "category": "중식",
+    "kakaoLink": "https://map.kakao.com/place/10500536"
   },
   {
     "id": "yd-8zxcbxo2bi4s",
@@ -630,7 +661,8 @@
     "name": "브레드피트",
     "source": "https://www.diningcode.com/profile.php?rid=3cJ0yX9tPMt0",
     "cuisine": "베이커리, 커피",
-    "category": "카페·디저트"
+    "category": "카페·디저트",
+    "kakaoLink": "https://map.kakao.com/place/27545464"
   },
   {
     "id": "yd-zleoqb2wyzil",
@@ -656,7 +688,8 @@
     },
     "source": "https://www.diningcode.com/profile.php?rid=dzstEi9DW7wS",
     "cuisine": "칼국수, 콩국수",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/846411031"
   },
   {
     "id": "yd-wwucwpt6klvj",
@@ -667,7 +700,8 @@
     "name": "서청미역 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=wWUCWpT6KlVJ",
     "cuisine": "미역국",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/548405740"
   },
   {
     "id": "yd-ti0byz4r6buv",
@@ -678,7 +712,8 @@
     "name": "털보스테이크",
     "source": "https://www.diningcode.com/profile.php?rid=tI0BYZ4r6buV",
     "cuisine": "부대찌개, 부대전골",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/14822491"
   },
   {
     "id": "yd-j4pc1a1pdvzi",
@@ -721,7 +756,8 @@
     "name": "여의도 초장집",
     "source": "https://www.diningcode.com/profile.php?rid=7myzJ0EtC3Aa",
     "cuisine": "막회, 굴국밥",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/2106521009"
   },
   {
     "id": "yd-ztgvrkulzso5",
@@ -741,7 +777,8 @@
     "name": "BBQ",
     "source": "https://www.diningcode.com/profile.php?rid=OOCqJ4yEf9B5",
     "cuisine": "치킨, 치맥",
-    "category": "기타"
+    "category": "기타",
+    "kakaoLink": "https://map.kakao.com/place/18898412"
   },
   {
     "id": "yd-hvt6uxs4rpnj",
@@ -752,7 +789,8 @@
     "name": "아오내순대 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=hVT6uXS4rPNJ",
     "cuisine": "순대국",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/779005209"
   },
   {
     "id": "yd-8dbaugidn0ex",
@@ -762,7 +800,8 @@
     "name": "아카이코",
     "source": "https://www.diningcode.com/profile.php?rid=8DbaUGIdN0EX",
     "cuisine": "라멘, 쇼유라멘",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/365942111"
   },
   {
     "id": "yd-2oz1yxx2bpl7",
@@ -772,7 +811,8 @@
     "name": "현선이네",
     "source": "https://www.diningcode.com/profile.php?rid=2OZ1yXx2bPl7",
     "cuisine": "떡볶이, 분식",
-    "category": "분식"
+    "category": "분식",
+    "kakaoLink": "https://map.kakao.com/place/389728567"
   },
   {
     "id": "yd-vzdujfhiperw",
@@ -782,7 +822,8 @@
     "name": "송옥",
     "source": "https://www.diningcode.com/profile.php?rid=vzDUJFHIpErW",
     "cuisine": "메밀국수, 돌솥비빔밥",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/535283129"
   },
   {
     "id": "yd-ujwgsslp6owk",
@@ -793,7 +834,8 @@
     "name": "자린고비",
     "source": "https://www.diningcode.com/profile.php?rid=ujWGSsLP6oWK",
     "cuisine": "집밥, 황태요리",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/20492409"
   },
   {
     "id": "yd-by2cm4mtpjqn",
@@ -815,7 +857,8 @@
     "name": "신승반점 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=M3FwYD6pifAk",
     "cuisine": "유니짜장, 탕수육",
-    "category": "중식"
+    "category": "중식",
+    "kakaoLink": "https://map.kakao.com/place/1705785545"
   },
   {
     "id": "yd-1b2gjweavzub",
@@ -848,7 +891,8 @@
     "name": "리스카페 여의도점",
     "source": "https://www.diningcode.com/profile.php?rid=ual2kKWalEL5",
     "cuisine": "브런치, 라자냐",
-    "category": "양식"
+    "category": "양식",
+    "kakaoLink": "https://map.kakao.com/place/1774555947"
   },
   {
     "id": "yd-spvbvglt9ua3",
@@ -858,7 +902,8 @@
     "name": "돈이찌 IFC몰점",
     "source": "https://www.diningcode.com/profile.php?rid=sPVbVglT9UA3",
     "cuisine": "라멘, 푸드코트",
-    "category": "일식"
+    "category": "일식",
+    "kakaoLink": "https://map.kakao.com/place/1790793316"
   },
   {
     "id": "yd-7pk0gfqtccng",
@@ -890,7 +935,8 @@
     "name": "우들목",
     "source": "https://www.diningcode.com/profile.php?rid=CcDQYrtcxR9b",
     "cuisine": "돼지갈비, 소갈비",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/1227064764"
   },
   {
     "id": "yd-e2enmhktspwk",
@@ -934,6 +980,7 @@
     "cuisine": "한식 · 김치찌개 · 제육쌈밥",
     "source": "https://map.kakao.com/place/8538563",
     "coordinateSource": "https://findby.co.kr/details/07333-115603118002-st-652c09e2f27008be2c4eb515",
-    "category": "한식"
+    "category": "한식",
+    "kakaoLink": "https://map.kakao.com/place/8538563"
   }
 ]

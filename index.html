@@ -35,6 +35,7 @@
 <p>카카오맵 사용 설정을 ON으로 바꾸고 해당 JavaScript 키의 SDK 도메인에 <b id="domain"></b>을 등록하세요.</p>
 <form id="keyForm"><input type="password" autocomplete="off" aria-label="카카오 JavaScript 키" placeholder="카카오 JavaScript 키만 입력" required pattern="[a-fA-F0-9]{32}"><button>이 탭에 적용</button><button type="button" id="forgetKey">입력 취소 및 초기화</button></form>
 </details><small id="mapStatus" role="status"></small>
+<label class="checkedPrice"><input type="checkbox" id="verifiedOnly"> 카카오맵 가격 확인 메뉴만 보기</label>
 <div id="notice" role="status">여의도 심팩빌딩 반경 1km · 직선거리 · 단백질 하한 기준</div><!-- REGION_REQUEST -->
 <button id="add" hidden>＋ 지도 중심에 식당 등록</button><div class="views"><button id="stores">식당별 보기</button><button id="dishes">전체 메뉴</button></div><div class="bar"><b id="count" aria-live="polite"></b><select id="order" aria-label="정렬"><option value="distance">가까운 순</option><option value="ratio">가성비 순</option><option value="protein">단백질 높은 순</option><option value="price">낮은 가격 순</option></select></div>
 <div id="list"></div>

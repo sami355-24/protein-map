@@ -47,3 +47,5 @@ Mac에서 Start.command를 실행한 뒤 http://127.0.0.1:8787 을 엽니다. No
 ## 지역 추가 요청
 
 [지역 요청 양식](requests/README.md)을 참고해 requests 폴더에 PR을 제출합니다. GitHub Actions로 Pages를 배포하면 지도에 요청 링크가 생깁니다. 요청 파일은 공개 지도 데이터에 포함되지 않습니다.
+
+[지역 추가 PR 작성 예시](requests/EXAMPLE.md)

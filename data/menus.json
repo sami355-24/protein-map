@@ -15,7 +15,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "parts": "",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "ss-rice",
@@ -24,7 +25,8 @@
     "price": 11900,
     "updatedAt": "2026-12-16",
     "parts": "",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jj-kong",
@@ -33,7 +35,8 @@
     "price": 15000,
     "updatedAt": "2026-12-16",
     "parts": "",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jj-chicken",
@@ -42,7 +45,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "parts": "",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "fish-m",
@@ -157,7 +161,8 @@
     "price": 13500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "fish-menu-11",
@@ -211,7 +216,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jinju-menu-3",
@@ -220,7 +226,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jinju-menu-5",
@@ -229,7 +236,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jinju-menu-6",
@@ -238,7 +246,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jinju-menu-7",
@@ -247,7 +256,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "jinju-menu-8",
@@ -256,7 +266,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-1",
@@ -265,7 +276,8 @@
     "price": 12500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-2",
@@ -274,7 +286,8 @@
     "price": 11900,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-3",
@@ -283,7 +296,8 @@
     "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-4",
@@ -292,7 +306,8 @@
     "price": 12500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-5",
@@ -301,7 +316,8 @@
     "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-6",
@@ -310,7 +326,8 @@
     "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-7",
@@ -319,16 +336,18 @@
     "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-8",
     "restaurantId": "singsing",
     "name": "바질파스타 샐러드",
-    "price": 13500,
+    "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-9",
@@ -337,7 +356,8 @@
     "price": 12000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-10",
@@ -346,7 +366,8 @@
     "price": 14000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-12",
@@ -355,7 +376,8 @@
     "price": 15000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-14",
@@ -364,7 +386,8 @@
     "price": 15500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-15",
@@ -373,7 +396,8 @@
     "price": 8100,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-16",
@@ -382,7 +406,8 @@
     "price": 8100,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-17",
@@ -391,7 +416,8 @@
     "price": 9400,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-18",
@@ -454,7 +480,8 @@
     "price": 11900,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-25",
@@ -553,7 +580,8 @@
     "price": 11900,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-36",
@@ -652,7 +680,8 @@
     "price": 12500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-47",
@@ -751,7 +780,8 @@
     "price": 12500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-58",
@@ -778,7 +808,8 @@
     "price": 13000,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-61",
@@ -787,7 +818,8 @@
     "price": 11900,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "singsing-menu-62",
@@ -796,7 +828,8 @@
     "price": 12500,
     "updatedAt": "2026-12-16",
     "portion": "",
-    "parts": ""
+    "parts": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "mamas-menu-1",
@@ -1377,9 +1410,10 @@
     "id": "chaal-1",
     "restaurantId": "chaal",
     "name": "오렌지 치킨",
-    "price": 25500,
+    "price": 23500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-2",
@@ -1401,9 +1435,10 @@
     "id": "chaal-4",
     "restaurantId": "chaal",
     "name": "차알 마라샹궈",
-    "price": 31000,
+    "price": 28500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-5",
@@ -1417,9 +1452,10 @@
     "id": "chaal-6",
     "restaurantId": "chaal",
     "name": "새우바게뜨",
-    "price": 17500,
+    "price": 16900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-7",
@@ -1433,25 +1469,28 @@
     "id": "chaal-8",
     "restaurantId": "chaal",
     "name": "탄탄면",
-    "price": 15500,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-9",
     "restaurantId": "chaal",
     "name": "차우멘",
-    "price": 15500,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-10",
     "restaurantId": "chaal",
     "name": "제네럴 쏘 치킨",
-    "price": 22500,
+    "price": 20500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "chaal-11",
@@ -1483,7 +1522,8 @@
     "name": "등심카츠",
     "price": 17000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-1",
@@ -1491,7 +1531,8 @@
     "name": "특안심카츠",
     "price": 18000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-2",
@@ -1507,7 +1548,8 @@
     "name": "통생선카츠반상",
     "price": 31000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-4",
@@ -1515,7 +1557,8 @@
     "name": "차돌우동반상",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-5",
@@ -1531,7 +1574,8 @@
     "name": "차돌냉소바반상",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-7",
@@ -1547,7 +1591,8 @@
     "name": "통등심카츠동",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-9",
@@ -1555,7 +1600,8 @@
     "name": "김치카츠나베",
     "price": 17000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-10",
@@ -1563,7 +1609,8 @@
     "name": "카츠8후토마끼",
     "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-11",
@@ -1587,7 +1634,8 @@
     "name": "통등심카츠샌드",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-14",
@@ -1595,15 +1643,17 @@
     "name": "탓푸리타마고샌드",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-15",
     "restaurantId": "katsu8",
     "name": "치즈카츠",
-    "price": 20000,
+    "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-16",
@@ -1611,7 +1661,8 @@
     "name": "블랙타이거새우카츠",
     "price": 21000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-17",
@@ -1619,7 +1670,8 @@
     "name": "통생선카츠",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-18",
@@ -1627,7 +1679,8 @@
     "name": "등심카츠반상",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-19",
@@ -1635,7 +1688,8 @@
     "name": "특안심카츠반상",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "katsu8-20",
@@ -1651,7 +1705,8 @@
     "name": "치즈카츠반상",
     "price": 24000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "theplace-0",
@@ -2371,7 +2426,8 @@
     "name": "화이트라구파스타",
     "price": 28000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ivoqujxfkt20-2",
@@ -2403,7 +2459,8 @@
     "name": "트러플 프렌치프라이",
     "price": 9000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ivoqujxfkt20-6",
@@ -2459,7 +2516,8 @@
     "name": "불갈비",
     "price": 38500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-qqyhhqknypzo-1",
@@ -2467,7 +2525,8 @@
     "name": "추어탕",
     "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-qqyhhqknypzo-2",
@@ -2475,7 +2534,8 @@
     "name": "육개장",
     "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-qqyhhqknypzo-3",
@@ -2483,7 +2543,8 @@
     "name": "비빔밥",
     "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-qqyhhqknypzo-4",
@@ -2491,7 +2552,8 @@
     "name": "미더덕찜",
     "price": 29000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hjlmqily9ftu-0",
@@ -2507,15 +2569,17 @@
     "name": "아메리카노 그냥",
     "price": 2500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hjlmqily9ftu-2",
     "restaurantId": "yd-hjlmqily9ftu",
     "name": "프렌치바닐라",
-    "price": 5200,
+    "price": 4900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hjlmqily9ftu-3",
@@ -2529,17 +2593,19 @@
     "id": "yd-hjlmqily9ftu-4",
     "restaurantId": "yd-hjlmqily9ftu",
     "name": "카페 모카",
-    "price": 5500,
+    "price": 4900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hjlmqily9ftu-5",
     "restaurantId": "yd-hjlmqily9ftu",
     "name": "연유라떼",
-    "price": 4900,
+    "price": 4500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hjlmqily9ftu-6",
@@ -2665,9 +2731,10 @@
     "id": "yd-hjlmqily9ftu-21",
     "restaurantId": "yd-hjlmqily9ftu",
     "name": "바닐라라떼",
-    "price": 4800,
+    "price": 4200,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-p0losw2lorrt-0",
@@ -2675,15 +2742,17 @@
     "name": "저녁",
     "price": 100000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-p0losw2lorrt-1",
     "restaurantId": "yd-p0losw2lorrt",
     "name": "점심",
-    "price": 45000,
+    "price": 44000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-0",
@@ -2697,9 +2766,10 @@
     "id": "yd-e734rprqi8bi-1",
     "restaurantId": "yd-e734rprqi8bi",
     "name": "1SET PASTA&RISOTTO",
-    "price": 53000,
+    "price": 51000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-2",
@@ -2723,7 +2793,8 @@
     "name": "목살 샐러드",
     "price": 19900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-5",
@@ -2763,15 +2834,17 @@
     "name": "큐브 찹스테이크",
     "price": 29900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-10",
     "restaurantId": "yd-e734rprqi8bi",
     "name": "치킨 필라프",
-    "price": 16000,
+    "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-11",
@@ -2779,15 +2852,17 @@
     "name": "김치 필라프",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-12",
     "restaurantId": "yd-e734rprqi8bi",
     "name": "2SET PASTA&STEAK",
-    "price": 67000,
+    "price": 66000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-e734rprqi8bi-13",
@@ -2889,17 +2964,19 @@
     "id": "yd-a1dzyf6sojfu-2",
     "restaurantId": "yd-a1dzyf6sojfu",
     "name": "해물짬뽕",
-    "price": 12000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-a1dzyf6sojfu-3",
     "restaurantId": "yd-a1dzyf6sojfu",
     "name": "해물볶음밥",
-    "price": 11000,
+    "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-a1dzyf6sojfu-4",
@@ -2921,9 +2998,10 @@
     "id": "yd-a1dzyf6sojfu-6",
     "restaurantId": "yd-a1dzyf6sojfu",
     "name": "수제군만두",
-    "price": 11000,
+    "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-a1dzyf6sojfu-7",
@@ -2987,7 +3065,8 @@
     "name": "유니짜장면",
     "price": 9000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-gctsmzphlqdo-0",
@@ -3001,9 +3080,10 @@
     "id": "yd-gctsmzphlqdo-1",
     "restaurantId": "yd-gctsmzphlqdo",
     "name": "당일도축 뭉티기",
-    "price": 49000,
+    "price": 44000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-gctsmzphlqdo-2",
@@ -3257,17 +3337,19 @@
     "id": "yd-l98o3sftooqs-0",
     "restaurantId": "yd-l98o3sftooqs",
     "name": "망개떡 소 (12개)",
-    "price": 18000,
+    "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-l98o3sftooqs-1",
     "restaurantId": "yd-l98o3sftooqs",
     "name": "망개떡 중 (20개)",
-    "price": 30000,
+    "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-l98o3sftooqs-2",
@@ -3353,9 +3435,10 @@
     "id": "yd-l98o3sftooqs-12",
     "restaurantId": "yd-l98o3sftooqs",
     "name": "망개떡 대 (30개)",
-    "price": 45000,
+    "price": 35000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-l98o3sftooqs-13",
@@ -3417,9 +3500,10 @@
     "id": "yd-l98o3sftooqs-20",
     "restaurantId": "yd-l98o3sftooqs",
     "name": "연잎약식",
-    "price": 3500,
+    "price": 3000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-l98o3sftooqs-21",
@@ -3435,15 +3519,17 @@
     "name": "쑥인절미",
     "price": 2000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-l98o3sftooqs-23",
     "restaurantId": "yd-l98o3sftooqs",
     "name": "두텁떡",
-    "price": 3500,
+    "price": 3000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-uj0eupulbbc3-0",
@@ -3547,7 +3633,8 @@
     "name": "새우튀김",
     "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-yvihh0gvqnrp-8",
@@ -3555,7 +3642,8 @@
     "name": "산낙지",
     "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-yvihh0gvqnrp-9",
@@ -3563,23 +3651,26 @@
     "name": "활전복",
     "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-3klp70rla5wu-0",
     "restaurantId": "yd-3klp70rla5wu",
     "name": "아메리카노",
-    "price": 4300,
+    "price": 3800,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-3klp70rla5wu-1",
     "restaurantId": "yd-3klp70rla5wu",
     "name": "카페라떼",
-    "price": 4700,
+    "price": 4300,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-3klp70rla5wu-2",
@@ -3587,7 +3678,8 @@
     "name": "피치쿼츠",
     "price": 5500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ez1vfwx1smz1-0",
@@ -3651,15 +3743,17 @@
     "name": "에그타르트",
     "price": 3900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ssjgvj97r8as-1",
     "restaurantId": "yd-ssjgvj97r8as",
     "name": "나비파이",
-    "price": 3900,
+    "price": 4300,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ssjgvj97r8as-2",
@@ -3707,7 +3801,8 @@
     "name": "꽈리고추닭조림",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-rs0rmxqimt2f-2",
@@ -3715,7 +3810,8 @@
     "name": "바지락탕",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-rs0rmxqimt2f-3",
@@ -3723,7 +3819,8 @@
     "name": "청어알두부김쌈",
     "price": 20000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-rs0rmxqimt2f-4",
@@ -3739,7 +3836,8 @@
     "name": "미나리새우전",
     "price": 22000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-rs0rmxqimt2f-6",
@@ -4211,7 +4309,8 @@
     "name": "제육직화",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-1",
@@ -4219,7 +4318,8 @@
     "name": "오삼직화",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-2",
@@ -4227,7 +4327,8 @@
     "name": "쭈삼직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-3",
@@ -4235,7 +4336,8 @@
     "name": "낙삼직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-4",
@@ -4243,7 +4345,8 @@
     "name": "오징어직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-5",
@@ -4251,7 +4354,8 @@
     "name": "쭈꾸미직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-6",
@@ -4259,7 +4363,8 @@
     "name": "낙지직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-7",
@@ -4267,7 +4372,8 @@
     "name": "해물모듬직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-zc6lpuwivdoi-8",
@@ -4817,9 +4923,10 @@
     "id": "yd-hye2vtp7kadv-2",
     "restaurantId": "yd-hye2vtp7kadv",
     "name": "봉골레",
-    "price": 25000,
+    "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-3",
@@ -4857,9 +4964,10 @@
     "id": "yd-hye2vtp7kadv-7",
     "restaurantId": "yd-hye2vtp7kadv",
     "name": "고르곤만조 파스타",
-    "price": 28000,
+    "price": 27000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-8",
@@ -4883,7 +4991,8 @@
     "name": "연어 리조또",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-11",
@@ -4905,9 +5014,10 @@
     "id": "yd-hye2vtp7kadv-13",
     "restaurantId": "yd-hye2vtp7kadv",
     "name": "풍기 리조또",
-    "price": 28000,
+    "price": 27000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-14",
@@ -4915,7 +5025,8 @@
     "name": "고르곤졸라",
     "price": 22000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-15",
@@ -4923,15 +5034,17 @@
     "name": "마르게리따",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-16",
     "restaurantId": "yd-hye2vtp7kadv",
     "name": "디아볼라",
-    "price": 27000,
+    "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hye2vtp7kadv-17",
@@ -5035,7 +5148,8 @@
     "name": "두부김치",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-4",
@@ -5043,7 +5157,8 @@
     "name": "소고기육전(대)",
     "price": 29000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-5",
@@ -5051,7 +5166,8 @@
     "name": "소고기육전(중)",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-6",
@@ -5059,7 +5175,8 @@
     "name": "해물파전",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-7",
@@ -5067,7 +5184,8 @@
     "name": "육새전",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-8",
@@ -5075,7 +5193,8 @@
     "name": "홍어전",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-9",
@@ -5155,7 +5274,8 @@
     "name": "통문어보쌈",
     "price": 57000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-19",
@@ -5163,7 +5283,8 @@
     "name": "홍어삼합",
     "price": 52000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-20",
@@ -5171,7 +5292,8 @@
     "name": "명태회무침보쌈",
     "price": 45000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-21",
@@ -5195,7 +5317,8 @@
     "name": "낙지해물순두부탕",
     "price": 29000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ekvq41h6okls-24",
@@ -5211,15 +5334,17 @@
     "name": "점심특선) 얼큰한 국물 닭갈비",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-1",
     "restaurantId": "yd-pzoh5leszzkx",
     "name": "점심특선) 소고기 된장전골",
-    "price": 13000,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-2",
@@ -5227,7 +5352,8 @@
     "name": "💁진가 삼촌카세 (1인)",
     "price": 29000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-3",
@@ -5235,23 +5361,26 @@
     "name": "🥩1+한우 등심 풀코스 (1인)",
     "price": 39000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-4",
     "restaurantId": "yd-pzoh5leszzkx",
     "name": "점심특선) 부대 김치전골",
-    "price": 11000,
+    "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-5",
     "restaurantId": "yd-pzoh5leszzkx",
     "name": "점심특선) 투움바 김치전골",
-    "price": 12000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-pzoh5leszzkx-6",
@@ -5273,9 +5402,10 @@
     "id": "yd-pzoh5leszzkx-8",
     "restaurantId": "yd-pzoh5leszzkx",
     "name": "차돌 숙주볶음",
-    "price": 19000,
+    "price": 20000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ix7zsd5goorz-0",
@@ -5571,7 +5701,9 @@
     "name": "쭈삼직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-2",
@@ -5579,7 +5711,9 @@
     "name": "제육직화",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-3",
@@ -5587,7 +5721,9 @@
     "name": "오징어직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-4",
@@ -5595,7 +5731,9 @@
     "name": "낙지직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-5",
@@ -5603,7 +5741,9 @@
     "name": "해물모듬직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-6",
@@ -5611,7 +5751,9 @@
     "name": "오삼직화",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-7",
@@ -5619,7 +5761,9 @@
     "name": "낙삼직화",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-8",
@@ -5627,7 +5771,9 @@
     "name": "쭈꾸미직화",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 이상 주문"
   },
   {
     "id": "yd-vfzkuanupyrb-9",
@@ -5649,9 +5795,10 @@
     "id": "yd-4pximf0wkmta-0",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "치킨 부리또",
-    "price": 8000,
+    "price": 9000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-1",
@@ -5691,7 +5838,8 @@
     "name": "크림치즈볼",
     "price": 2500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-6",
@@ -5699,7 +5847,8 @@
     "name": "일회용 매운소스 15g",
     "price": 600,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-7",
@@ -5713,41 +5862,46 @@
     "id": "yd-4pximf0wkmta-8",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "과콰치폴레 부리또",
-    "price": 10500,
+    "price": 11500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-9",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "비프 부리또",
-    "price": 9000,
+    "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-10",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "텐더 부리또",
-    "price": 8500,
+    "price": 9500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-11",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "잔슨빌소시지 부리또",
-    "price": 10000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-12",
     "restaurantId": "yd-4pximf0wkmta",
     "name": "부리또 + 사이드 + 음료",
-    "price": 12000,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-13",
@@ -5755,7 +5909,8 @@
     "name": "새우튀김",
     "price": 3000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-14",
@@ -5763,7 +5918,8 @@
     "name": "케이준감자튀김",
     "price": 3000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-15",
@@ -5771,7 +5927,8 @@
     "name": "나초칩+체다소스+살사소스",
     "price": 3500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-4pximf0wkmta-16",
@@ -5795,7 +5952,8 @@
     "name": "명란마요밥",
     "price": 4500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-2",
@@ -5811,7 +5969,8 @@
     "name": "마제소바",
     "price": 13500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-4",
@@ -5819,7 +5978,8 @@
     "name": "파이탄쇼유",
     "price": 13500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-5",
@@ -5827,7 +5987,8 @@
     "name": "쇼유라멘",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-6",
@@ -5835,7 +5996,8 @@
     "name": "시오라멘",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-7",
@@ -5843,7 +6005,8 @@
     "name": "고추기름밥",
     "price": 3500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-8",
@@ -5859,7 +6022,8 @@
     "name": "파이탄시오",
     "price": 13500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-10",
@@ -5867,7 +6031,8 @@
     "name": "토핑 전부 추가",
     "price": 5000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-b33cc8hdggkr-11",
@@ -5883,7 +6048,8 @@
     "name": "비빔국수",
     "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-exerloobxdpk-1",
@@ -5899,7 +6065,8 @@
     "name": "잔치국수",
     "price": 9000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-exerloobxdpk-3",
@@ -6065,9 +6232,10 @@
     "id": "yd-muqdhps9rgbb-1",
     "restaurantId": "yd-muqdhps9rgbb",
     "name": "아메리카노",
-    "price": 1900,
+    "price": 2000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-muqdhps9rgbb-2",
@@ -6083,7 +6251,8 @@
     "name": "카푸치노",
     "price": 3500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-muqdhps9rgbb-4",
@@ -6153,9 +6322,10 @@
     "id": "yd-muqdhps9rgbb-12",
     "restaurantId": "yd-muqdhps9rgbb",
     "name": "카페라떼",
-    "price": 3500,
+    "price": 3000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-muqdhps9rgbb-13",
@@ -6449,9 +6619,10 @@
     "id": "yd-myrjxhgd65ik-19",
     "restaurantId": "yd-myrjxhgd65ik",
     "name": "메밀소바",
-    "price": 9900,
+    "price": 8900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-myrjxhgd65ik-20",
@@ -6569,9 +6740,10 @@
     "id": "yd-g36nc3drrkfh-5",
     "restaurantId": "yd-g36nc3drrkfh",
     "name": "깽까리까이",
-    "price": 15000,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-g36nc3drrkfh-6",
@@ -6593,9 +6765,10 @@
     "id": "yd-g36nc3drrkfh-8",
     "restaurantId": "yd-g36nc3drrkfh",
     "name": "톰양쿵",
-    "price": 18000,
+    "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-g36nc3drrkfh-9",
@@ -6603,7 +6776,8 @@
     "name": "텃만꿍",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-g36nc3drrkfh-10",
@@ -6617,9 +6791,10 @@
     "id": "yd-g36nc3drrkfh-11",
     "restaurantId": "yd-g36nc3drrkfh",
     "name": "얌운센",
-    "price": 14000,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-g36nc3drrkfh-12",
@@ -6649,9 +6824,10 @@
     "id": "yd-g36nc3drrkfh-15",
     "restaurantId": "yd-g36nc3drrkfh",
     "name": "뽀삐아",
-    "price": 8000,
+    "price": 7000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-g36nc3drrkfh-16",
@@ -6667,7 +6843,8 @@
     "name": "야채카레",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hkbrhubmmd0g-1",
@@ -6689,9 +6866,10 @@
     "id": "yd-hkbrhubmmd0g-3",
     "restaurantId": "yd-hkbrhubmmd0g",
     "name": "닭꼬치카레",
-    "price": 13500,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hkbrhubmmd0g-4",
@@ -6707,7 +6885,8 @@
     "name": "가쿠니카레",
     "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hkbrhubmmd0g-6",
@@ -6977,9 +7156,10 @@
     "id": "yd-95nql4plf9fg-1",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "생 양로스(150g)",
-    "price": 34000,
+    "price": 33000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-2",
@@ -6993,25 +7173,28 @@
     "id": "yd-95nql4plf9fg-3",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "우 세트(2~3인)",
-    "price": 176000,
+    "price": 151000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-4",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "3인 세트",
-    "price": 199000,
+    "price": 176000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-5",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "4인 세트",
-    "price": 274000,
+    "price": 249000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-6",
@@ -7027,7 +7210,8 @@
     "name": "김부각육회",
     "price": 28000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-8",
@@ -7035,7 +7219,8 @@
     "name": "명란파밥",
     "price": 7000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-9",
@@ -7043,7 +7228,8 @@
     "name": "소고기장터국",
     "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-10",
@@ -7051,31 +7237,35 @@
     "name": "생메밀막국수",
     "price": 8000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-11",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "2인 세트",
-    "price": 126000,
+    "price": 105000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-12",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "양 세트(2~3인)",
-    "price": 156000,
+    "price": 134000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-13",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "숙성 생갈비(200g)",
-    "price": 37000,
+    "price": 36000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-14",
@@ -7091,7 +7281,8 @@
     "name": "mb9+부채살(120g)",
     "price": 38000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-16",
@@ -7099,15 +7290,17 @@
     "name": "mb9+살치살(120g)",
     "price": 42000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-95nql4plf9fg-17",
     "restaurantId": "yd-95nql4plf9fg",
     "name": "특제 양념구이(150g)",
-    "price": 34000,
+    "price": 32000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-fn5fmk3mxamq-0",
@@ -7313,9 +7506,10 @@
     "id": "yd-jz1t9xtzgzbh-0",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "탕수육",
-    "price": 33000,
+    "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-1",
@@ -7323,15 +7517,17 @@
     "name": "양장피",
     "price": 39000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-2",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "오향장육",
-    "price": 38000,
+    "price": 37000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-3",
@@ -7345,33 +7541,37 @@
     "id": "yd-jz1t9xtzgzbh-4",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "당면잡채",
-    "price": 28000,
+    "price": 27000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-5",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "난자완스",
-    "price": 36000,
+    "price": 35000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-6",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "덴뿌라",
-    "price": 32000,
+    "price": 29000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-7",
     "restaurantId": "yd-jz1t9xtzgzbh",
     "name": "계란탕",
-    "price": 27000,
+    "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-8",
@@ -7379,7 +7579,8 @@
     "name": "라조기",
     "price": 33000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-9",
@@ -7387,7 +7588,8 @@
     "name": "깐풍기",
     "price": 34000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-10",
@@ -7395,7 +7597,8 @@
     "name": "깐풍육",
     "price": 35000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-11",
@@ -7403,7 +7606,8 @@
     "name": "깐풍새우",
     "price": 47000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-12",
@@ -7411,7 +7615,8 @@
     "name": "해삼탕",
     "price": 66000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-13",
@@ -7419,7 +7624,8 @@
     "name": "삼선볶음밥",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-14",
@@ -7427,7 +7633,8 @@
     "name": "오향족발",
     "price": 46000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-15",
@@ -7435,7 +7642,8 @@
     "name": "해물잡탕",
     "price": 43000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-16",
@@ -7443,7 +7651,8 @@
     "name": "유산슬",
     "price": 43000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-jz1t9xtzgzbh-17",
@@ -7451,7 +7660,8 @@
     "name": "고추잡채",
     "price": 35000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8zxcbxo2bi4s-0",
@@ -7577,9 +7787,10 @@
     "id": "yd-3cj0yx9tpmt0-0",
     "restaurantId": "yd-3cj0yx9tpmt0",
     "name": "아메리카노",
-    "price": 3900,
+    "price": 4200,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-3cj0yx9tpmt0-1",
@@ -7609,9 +7820,10 @@
     "id": "yd-3cj0yx9tpmt0-4",
     "restaurantId": "yd-3cj0yx9tpmt0",
     "name": "숙성연어 샌드위치",
-    "price": 13500,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-3cj0yx9tpmt0-5",
@@ -7705,9 +7917,10 @@
     "id": "yd-3cj0yx9tpmt0-16",
     "restaurantId": "yd-3cj0yx9tpmt0",
     "name": "와규 불고기 샌드위치",
-    "price": 12500,
+    "price": 12900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-0",
@@ -7721,9 +7934,10 @@
     "id": "yd-dzstei9dw7ws-1",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "칼국수",
-    "price": 12000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-2",
@@ -7777,9 +7991,10 @@
     "id": "yd-dzstei9dw7ws-8",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "떡국",
-    "price": 12000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-9",
@@ -7809,33 +8024,37 @@
     "id": "yd-dzstei9dw7ws-12",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "떡만두국",
-    "price": 14000,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-13",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "비빔국수",
-    "price": 12000,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-14",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "해장칼국수",
-    "price": 12500,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-15",
     "restaurantId": "yd-dzstei9dw7ws",
     "name": "손만두국",
-    "price": 13000,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-dzstei9dw7ws-16",
@@ -7865,9 +8084,10 @@
     "id": "yd-wwucwpt6klvj-0",
     "restaurantId": "yd-wwucwpt6klvj",
     "name": "조개 미역국",
-    "price": 12000,
+    "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-wwucwpt6klvj-1",
@@ -7889,9 +8109,10 @@
     "id": "yd-wwucwpt6klvj-3",
     "restaurantId": "yd-wwucwpt6klvj",
     "name": "전복 미역국",
-    "price": 16000,
+    "price": 18000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-wwucwpt6klvj-4",
@@ -7953,25 +8174,28 @@
     "id": "yd-ti0byz4r6buv-2",
     "restaurantId": "yd-ti0byz4r6buv",
     "name": "스테이크",
-    "price": 15000,
+    "price": 17000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ti0byz4r6buv-3",
     "restaurantId": "yd-ti0byz4r6buv",
     "name": "베이컨",
-    "price": 10000,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ti0byz4r6buv-4",
     "restaurantId": "yd-ti0byz4r6buv",
     "name": "소세지",
-    "price": 8000,
+    "price": 10000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-j4pc1a1pdvzi-0",
@@ -8449,9 +8673,10 @@
     "id": "yd-7myzj0etc3aa-11",
     "restaurantId": "yd-7myzj0etc3aa",
     "name": "갑오징어숙회",
-    "price": 35000,
+    "price": 28000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-7myzj0etc3aa-12",
@@ -8619,7 +8844,8 @@
     "name": "황금올리브치킨™",
     "price": 24000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-1",
@@ -8627,7 +8853,8 @@
     "name": "[황.양.반] 황올 반+양념 반",
     "price": 25500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-2",
@@ -8635,7 +8862,8 @@
     "name": "크런치 순살크래커",
     "price": 22000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-3",
@@ -8643,7 +8871,8 @@
     "name": "황금올리브치킨™블랙페퍼",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-4",
@@ -8651,7 +8880,8 @@
     "name": "크런치버터치킨",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-5",
@@ -8659,7 +8889,8 @@
     "name": "황금올리브치킨™양념",
     "price": 26000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-6",
@@ -8681,25 +8912,28 @@
     "id": "yd-oocqj4yef9b5-8",
     "restaurantId": "yd-oocqj4yef9b5",
     "name": "황금올리브치킨™반마리",
-    "price": 13500,
+    "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-9",
     "restaurantId": "yd-oocqj4yef9b5",
     "name": "황금올리브치킨™블랙페퍼 반마리",
-    "price": 14000,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-10",
     "restaurantId": "yd-oocqj4yef9b5",
     "name": "황금올리브치킨™양념 반마리",
-    "price": 14500,
+    "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-11",
@@ -8707,7 +8941,8 @@
     "name": "자메이카 통다리구이 반마리",
     "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-12",
@@ -8715,7 +8950,8 @@
     "name": "황금올리브치킨™속안심",
     "price": 22000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-13",
@@ -8723,7 +8959,8 @@
     "name": "뿜치킹 BBQ볼(5개)",
     "price": 6000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-14",
@@ -8731,7 +8968,8 @@
     "name": "뿜치킹 콘립(4개)",
     "price": 5000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-15",
@@ -8739,7 +8977,8 @@
     "name": "뿜치킹 감자튀김",
     "price": 5000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-oocqj4yef9b5-16",
@@ -8779,7 +9018,8 @@
     "name": "전통순댓국",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hvt6uxs4rpnj-1",
@@ -8787,7 +9027,8 @@
     "name": "아오내순댓국",
     "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hvt6uxs4rpnj-2",
@@ -8795,7 +9036,8 @@
     "name": "얼큰순댓국",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hvt6uxs4rpnj-3",
@@ -8803,7 +9045,8 @@
     "name": "곱창전골",
     "price": 38000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hvt6uxs4rpnj-4",
@@ -8811,7 +9054,8 @@
     "name": "모둠수육순대",
     "price": 36000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-hvt6uxs4rpnj-5",
@@ -8819,15 +9063,17 @@
     "name": "미나리해물파전",
     "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-0",
     "restaurantId": "yd-8dbaugidn0ex",
     "name": "쇼유라멘",
-    "price": 12500,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-1",
@@ -8881,9 +9127,10 @@
     "id": "yd-8dbaugidn0ex-7",
     "restaurantId": "yd-8dbaugidn0ex",
     "name": "깨 쇼유라멘",
-    "price": 13500,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-8",
@@ -8897,9 +9144,10 @@
     "id": "yd-8dbaugidn0ex-9",
     "restaurantId": "yd-8dbaugidn0ex",
     "name": "돈코츠 쇼유라멘(돈쇼라멘)",
-    "price": 13500,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-10",
@@ -8929,17 +9177,19 @@
     "id": "yd-8dbaugidn0ex-13",
     "restaurantId": "yd-8dbaugidn0ex",
     "name": "쇼유 밥",
-    "price": 12500,
+    "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-14",
     "restaurantId": "yd-8dbaugidn0ex",
     "name": "깨 쇼유 밥",
-    "price": 13500,
+    "price": 12000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-8dbaugidn0ex-15",
@@ -9131,7 +9381,8 @@
     "name": "현선이세트",
     "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-1",
@@ -9147,7 +9398,8 @@
     "name": "현선이콤보세트",
     "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-3",
@@ -9187,7 +9439,8 @@
     "name": "써니세트",
     "price": 18000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-8",
@@ -9195,7 +9448,8 @@
     "name": "현선이비어세트",
     "price": 32000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-9",
@@ -9203,7 +9457,8 @@
     "name": "베이비세트",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-10",
@@ -9219,7 +9474,8 @@
     "name": "떡볶이",
     "price": 6000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-2oz1yxx2bpl7-12",
@@ -9259,7 +9515,8 @@
     "name": "통낙지돌솥비빔밥",
     "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-3",
@@ -9275,7 +9532,8 @@
     "name": "돈가스김치뚝배기",
     "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-5",
@@ -9283,7 +9541,8 @@
     "name": "부대김치뚝배기",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-6",
@@ -9331,7 +9590,8 @@
     "name": "온메밀",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-12",
@@ -9339,7 +9599,8 @@
     "name": "비빔메밀",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-13",
@@ -9347,7 +9608,8 @@
     "name": "코다리비빔메밀",
     "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-14",
@@ -9363,7 +9625,8 @@
     "name": "돌냄비우동",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-16",
@@ -9371,7 +9634,8 @@
     "name": "돌솥비빔밥",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-vzdujfhiperw-17",
@@ -9379,7 +9643,8 @@
     "name": "더덕돌솥비빔밥",
     "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-0",
@@ -9387,7 +9652,8 @@
     "name": "황태구이정식",
     "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-1",
@@ -9403,7 +9669,8 @@
     "name": "접시만두",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-3",
@@ -9419,7 +9686,8 @@
     "name": "계란말이",
     "price": 16000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-5",
@@ -9427,7 +9695,8 @@
     "name": "해물파전",
     "price": 24000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-6",
@@ -9459,7 +9728,8 @@
     "name": "보쌈정식",
     "price": 15000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-10",
@@ -9475,7 +9745,8 @@
     "name": "황태국",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-12",
@@ -9483,7 +9754,8 @@
     "name": "황태미역국",
     "price": 11000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-13",
@@ -9499,7 +9771,8 @@
     "name": "육개장",
     "price": 14000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ujwgsslp6owk-15",
@@ -9507,7 +9780,8 @@
     "name": "떡만두국",
     "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-by2cm4mtpjqn-0",
@@ -9643,7 +9917,8 @@
     "name": "찹쌀탕수육(소)",
     "price": 30000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-m3fwyd6pifak-1",
@@ -9651,7 +9926,8 @@
     "name": "유니짜장면",
     "price": 11500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-1b2gjweavzub-0",
@@ -9907,7 +10183,8 @@
     "name": "쉬림프 보드카 마카로니",
     "price": 24900,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ual2kkwalel5-4",
@@ -10009,9 +10286,10 @@
     "id": "yd-spvbvglt9ua3-3",
     "restaurantId": "yd-spvbvglt9ua3",
     "name": "꽃갈비스테키동",
-    "price": 37000,
+    "price": 35000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-spvbvglt9ua3-4",
@@ -10049,9 +10327,10 @@
     "id": "yd-spvbvglt9ua3-8",
     "restaurantId": "yd-spvbvglt9ua3",
     "name": "부타규동",
-    "price": 15000,
+    "price": 13000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-7pk0gfqtccng-0",
@@ -10187,7 +10466,8 @@
     "name": "진갈비탕",
     "price": 21000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ccdqyrtcxr9b-2",
@@ -10257,9 +10537,10 @@
     "id": "yd-ccdqyrtcxr9b-10",
     "restaurantId": "yd-ccdqyrtcxr9b",
     "name": "한우육회돌솥비빔밥",
-    "price": 18000,
+    "price": 17000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "yd-ccdqyrtcxr9b-11",
@@ -11097,25 +11378,29 @@
     "id": "kakao-8538563-0",
     "restaurantId": "kakao-8538563",
     "name": "김치찌개정식",
-    "price": 14000,
+    "price": 14500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "kakao-8538563-1",
     "restaurantId": "kakao-8538563",
     "name": "제육쌈밥정식 (2인이상)",
-    "price": 13000,
+    "price": 27000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 총액"
   },
   {
     "id": "kakao-8538563-2",
     "restaurantId": "kakao-8538563",
     "name": "목살김치찜정식",
-    "price": 15000,
+    "price": 15500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "kakao-8538563-3",
@@ -11129,64 +11414,76 @@
     "id": "kakao-8538563-4",
     "restaurantId": "kakao-8538563",
     "name": "짜글짜글단품 (2인이상)",
-    "price": 12000,
+    "price": 27000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 총액"
   },
   {
     "id": "kakao-8538563-5",
     "restaurantId": "kakao-8538563",
     "name": "김치찌개단품",
-    "price": 10000,
+    "price": 10500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "kakao-8538563-6",
     "restaurantId": "kakao-8538563",
     "name": "김치스팸부대찌개정식 (2인이상)",
-    "price": 15000,
+    "price": 31000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 총액"
   },
   {
     "id": "kakao-8538563-7",
     "restaurantId": "kakao-8538563",
     "name": "김치스팸부대찌개단품 (2인이상)",
-    "price": 11000,
+    "price": 23000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 총액"
   },
   {
     "id": "kakao-8538563-8",
     "restaurantId": "kakao-8538563",
     "name": "제육쌈밥단품 (2인이상)",
-    "price": 12000,
+    "price": 25000,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16",
+    "priceNote": "2인 총액"
   },
   {
     "id": "kakao-8538563-9",
     "restaurantId": "kakao-8538563",
     "name": "목살김치찜단품",
-    "price": 11000,
+    "price": 11500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "kakao-8538563-10",
     "restaurantId": "kakao-8538563",
     "name": "치즈계란말이",
-    "price": 10000,
+    "price": 10500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   },
   {
     "id": "kakao-8538563-11",
     "restaurantId": "kakao-8538563",
     "name": "계란말이",
-    "price": 9000,
+    "price": 9500,
     "updatedAt": "2026-12-16",
-    "portion": ""
+    "portion": "",
+    "kakaoChecked": "2026-12-16"
   }
 ]

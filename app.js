@@ -6,8 +6,8 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 let map,refreshPins,selected,only=false,nearby=[],livePlaces=[],favorites=new Set()
 try{favorites=new Set(JSON.parse(localStorage.savedPlaces||'[]'))}catch{}
 const notice=s=>$('notice').textContent=s
-const all=()=>catalog.join({...db,restaurants:catalog.combinePlaces(catalog.merge(db.restaurants,nearby),livePlaces)}).map(r=>({...r,distance:Math.round(catalog.meters(r)),ratio:/나눠 먹는|피자 약|회 약|가식부 약|떡 1개|새우 살 약|음료 250ml/.test(r.serving||'')||/세트|셋트|[2-9]인(?!이상)|[2-9]~[2-9]|[2-9]인분/.test(r.menu||'')?null:r.protein*1000/r.price}))
-const money=r=>r.price?r.price.toLocaleString('ko-KR')+'원':'가격 미확인'
+const all=()=>catalog.join({...db,restaurants:catalog.combinePlaces(catalog.merge(db.restaurants,nearby),livePlaces)}).map(r=>({...r,distance:Math.round(catalog.meters(r)),ratio:r.priceNote==='2인 총액'||/나눠 먹는|피자 약|회 약|가식부 약|떡 1개|새우 살 약|음료 250ml/.test(r.serving||'')||/세트|셋트|[2-9]인(?!이상)|[2-9]~[2-9]|[2-9]인분/.test(r.menu||'')?null:r.protein*1000/r.price}))
+const money=r=>r.price?r.price.toLocaleString('ko-KR')+'원'+(r.priceNote?' ('+r.priceNote+')':''):'가격 미확인'
 const known=r=>Number.isFinite(r.protein)
 const grams=r=>known(r)?(r.protein===r.high?r.protein:r.protein+'–'+r.high)+'g':'구성 미확인'
 const nutrients=r=>known(r)?`<small class="macros">${r.official?'공식':'AI 추정'} · ${esc(r.serving||'1인분')} · 단백질 ${grams(r)} · ${r.kcal} kcal · 탄수 ${r.carbs}g · 지방 ${r.fat}g</small>`:'<small class="macros">구성 확인 필요</small>'
@@ -40,7 +40,8 @@ function saveRating(event,id){
  next.forEach((value,key)=>savedRatings.set(key,value))
  draw()
 }
-const info=r=>`<b>${esc(r.name)}</b> <small>${esc(r.category)+' · '}약 ${r.distance}m</small>${rating(r)}<div class="sub">${esc(r.menu||'메뉴 미확인')}</div><div class="stats">${money(r)}${known(r)?'<b>단백질 '+grams(r)+'</b>':''}</div><div class="macroLine">${known(r)?r.kcal+' kcal · 탄수화물 '+r.carbs+'g · 지방 '+r.fat+'g':'구성 확인 필요'}</div>`
+const priceStatus=r=>!r.price?'':r.kakaoChecked?'<small class="priceVerified">카카오맵 가격 확인</small>':'<small>카카오맵 미확인</small>'
+const info=r=>`<b>${esc(r.name)}</b> <small>${esc(r.category)+' · '}약 ${r.distance}m</small>${rating(r)}<div class="sub">${esc(r.menu||'메뉴 미확인')}</div><div class="stats"><span>${money(r)} ${priceStatus(r)}</span>${known(r)?'<b>단백질 '+grams(r)+'</b>':''}</div><div class="macroLine">${known(r)?r.kcal+' kcal · 탄수화물 '+r.carbs+'g · 지방 '+r.fat+'g':'구성 확인 필요'}</div>`
 const placeURL=id=>'https://map.kakao.com/place/'+id
 function placeAnchor(item){
  const id=catalog.placeId(item)
@@ -61,10 +62,10 @@ function details(item,rows){
  const neighbors=[...new Map(rows.filter(r=>r.lat===item.lat&&r.lng===item.lng&&r.restaurantId!==item.restaurantId).map(r=>[r.restaurantId,r])).values()]
  const others=neighbors.length?'<div class="neighbors">같은 위치의 다른 식당 '+neighbors.length+'곳 '+neighbors.map(r=>'<button data-id="'+r.id+'">'+esc(r.name)+'</button>').join('')+'</div>':''
  const options=rows.filter(r=>r.restaurantId===item.restaurantId)
- const tabs=options.length>1?'<details open class="choices"><summary>조건에 맞는 메뉴 '+options.length+'개</summary><div class="tabs">'+options.map(r=>`<button data-id="${r.id}" aria-pressed="${r.id===item.id}">${esc(r.menu)} · ${money(r)}${nutrients(r)}</button>`).join('')+'</div></details>':''
+ const tabs=options.length>1?'<details open class="choices"><summary>조건에 맞는 메뉴 '+options.length+'개</summary><div class="tabs">'+options.map(r=>`<button data-id="${r.id}" aria-pressed="${r.id===item.id}">${esc(r.menu)} · ${money(r)} ${priceStatus(r)}${nutrients(r)}</button>`).join('')+'</div></details>':''
  const facts=known(item)?`<div class="nutri"><div>단백질<b>${grams(item)}</b></div><div>열량<b>${item.kcal} kcal</b></div><div>탄수화물<b>${item.carbs}g</b></div><div>지방<b>${item.fat}g</b></div></div>
  <small>${item.official?'<a href="'+esc(item.url)+'" target="_blank" rel="noopener">공식 영양정보</a>':'AI 추정'} · ${esc(item.serving||'1인분')} 기준</small>`:'<p>메뉴 구성이나 분량이 불명확해 영양정보를 표시하지 않았습니다.</p>'
- const notes=[item.parts,...(item.basis||'').split(/(?<=\.)\s+/),item.date&&item.date+' 기준 · 가격 변동 가능'].filter(Boolean)
+ const notes=[item.parts,...(item.basis||'').split(/(?<=\.)\s+/),item.kakaoChecked?'카카오맵 가격 확인 · '+item.kakaoChecked+' · 가격 변동 가능':item.price&&'카카오맵 미확인 · '+(item.date||'기존')+' 등록 가격'].filter(Boolean)
  return `<button id="close" aria-label="닫기">✕</button><b>${esc(item.name)}</b> <small>${item.distance}m</small>${rating(item,true)}
  <div class="sub">${esc(item.address||'심팩빌딩 반경 1km')}</div>${others}${tabs}
  <div class="meal">${esc(item.menu||'메뉴 미확인')} <strong>${money(item)}</strong></div>${facts}
@@ -203,7 +204,7 @@ function previewRestaurant(row){
 function draw(){
  endPreview()
  const key=$('order').value,q=$('query').value.replaceAll(' ','').toLowerCase()
- const base=all().filter(r=>(!cuisines.size||cuisines.has(r.category))&&(!only||favorites.has(r.restaurantId))&&
+ const base=all().filter(r=>(!$('verifiedOnly').checked||r.kakaoChecked)&&(!cuisines.size||cuisines.has(r.category))&&(!only||favorites.has(r.restaurantId))&&
  (r.protein||0)>=+$('protein').value&&(r.name+r.category+(r.address||'')+(r.cuisine||'')+(r.menu||'')).replaceAll(' ','').toLowerCase().includes(q))
  const rows=budgetRows(base)
  chart(base,rows)
@@ -292,7 +293,7 @@ document.addEventListener('click',e=>{
  case 'stores':byStore=true;break
  case 'dishes':byStore=false;break
  case 'saved':only=!only;break
- case 'reset':cuisines.clear();showCuisines();setBudget();for(const id of ['protein','order'])$(id).selectedIndex=0;$('query').value='';only=false;selected=null;break
+ case 'reset':$('verifiedOnly').checked=false;cuisines.clear();showCuisines();setBudget();for(const id of ['protein','order'])$(id).selectedIndex=0;$('query').value='';only=false;selected=null;break
  case 'close':selected=null;break
  case 'gps':selected=null;map?.setView(origin,innerWidth<640?15:16);break
  case 'extra':return edit({...all().find(r=>r.id===selected),menu:'',portion:'',price:null,id:undefined})
@@ -300,7 +301,7 @@ document.addEventListener('click',e=>{
  }
  draw()
 })
-for(const id of ['query','protein','order'])$(id).oninput=draw
+for(const id of ['query','protein','order','verifiedOnly'])$(id).oninput=draw
 try{nearby=JSON.parse(localStorage.savedNearby||'[]').filter(r=>/^(node|way|relation)\d+$/.test(r.id))}catch{}
 if(local){
  $('mapSetup').hidden=false

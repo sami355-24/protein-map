@@ -14,7 +14,7 @@ globalThis.catalog=(()=>{
   }
   return restaurants.filter(inside).flatMap(r=>(grouped.get(r.id)||[{}]).map(m=>{
    const n=nutrients.get(m.id)
-   return {...r,category:cuisineOf(r,m),restaurantId:r.id,id:m.id||r.id,menu:m.name,price:m.price,portion:m.portion,parts:m.parts,date:m.updatedAt,...(n&&valid(n,m)?{...n,official:n.source==="OFFICIAL",source:r.source}:{})}
+   return {...r,category:cuisineOf(r,m),restaurantId:r.id,id:m.id||r.id,menu:m.name,price:m.price,kakaoChecked:m.kakaoChecked,priceNote:m.priceNote,portion:m.portion,parts:m.parts,date:m.updatedAt,...(n&&valid(n,m)?{...n,official:n.source==="OFFICIAL",source:r.source}:{})}
   }))
  }
  const query='[out:json][timeout:25];nwr["amenity"~"^(restaurant|fast_food|cafe|ice_cream|bar|pub|food_court)$"](around:1000,'+origin.join(',')+');out center;'
@@ -109,7 +109,7 @@ catalog.combinePlaces=function(saved,live){
     (r.address&&p.address&&p.address.includes(r.address.split(' ').slice(0,2).join(' ')+' '))))
   if(match){
    matched.add(match.id)
-   known.set(match.id,{...match,kakaoLink:p.source})
+   known.set(match.id,{...match,kakaoLink:match.kakaoLink||p.source})
   }else known.set(p.id,p)
  }
  return [...known.values()]

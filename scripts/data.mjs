@@ -19,7 +19,13 @@ export function put(data,row){
  const old=data.menus.find(m=>m.id===id)
  if(old&&old.restaurantId!==restaurantId)throw Error('식당 연결 오류')
  const m={id,restaurantId,name:menu,price,portion,updatedAt:date,parts:old?.price===price&&old.name===menu?old.parts||'':''}
- if(old)Object.assign(old,m)
+ if(old){
+  if(old.price!==price||old.name!==menu||old.portion!==portion){
+   delete old.kakaoChecked
+   delete old.priceNote
+  }
+  Object.assign(old,m)
+ }
  else data.menus.push(m)
  data.nutrition=data.nutrition.filter(n=>n.menuId!==id)
  data.nutrition.push({menuId:id,protein,high,kcal,carbs,fat,basis,source:'AI_ESTIMATED',analyzedAt:date,signature:[menu,portion]})
