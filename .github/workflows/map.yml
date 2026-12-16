@@ -41,6 +41,10 @@ jobs:
           fi
       - run: mkdir public && cp -R index.html app.js maps.js style.css catalog.js data public/
       - run: node scripts/request-link.mjs
+      - name: Configure Kakao Maps for Pages
+        run: node scripts/pages-key.mjs
+        env:
+          KAKAO_JS_KEY: ${{ secrets.KAKAO_JS_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

@@ -31,7 +31,7 @@ Mac에서 Start.command를 실행한 뒤 http://127.0.0.1:8787 을 엽니다. No
 
 1. [카카오 Developers](https://developers.kakao.com/console/app)에서 앱을 만들고 카카오맵 → 사용 설정을 ON으로 바꿉니다.
 2. 앱 설정 → 앱 → 플랫폼 키에서 JavaScript 키를 선택하고 JavaScript SDK 도메인에 `http://127.0.0.1:8787`과 실제 배포 주소의 출처(예: `https://계정명.github.io`)를 등록합니다.
-3. maps.js 첫 부분의 KAKAO_JS_KEY 빈 따옴표에 해당 JavaScript 키를 넣고 새로고침합니다. 브라우저에 공개되는 값입니다. REST 키, Admin 키, OpenAI 키는 넣지 마세요.
+3. GitHub 저장소의 Settings → Secrets and variables → Actions → New repository secret에서 `KAKAO_JS_KEY`에 카카오 JavaScript 키를 저장하고 main에 푸시해 다시 배포합니다. 이 키는 배포된 maps.js와 브라우저 요청에 공개되므로 SDK 도메인을 제한하세요. REST API 키, Admin 키, OpenAI 키는 넣지 마세요. 로컬은 Start.command에서 입력합니다.
 4. 키가 없으면 OpenStreetMap을 사용합니다. 카카오 장소 검색이 연결되지 않으면 OpenStreetMap으로 조회합니다. 가격표가 겹치면 초록 점으로 표시합니다. 점을 누르면 메뉴를 확인할 수 있습니다.
 
 [카카오맵 Web 가이드](https://apis.map.kakao.com/web/guide/)
